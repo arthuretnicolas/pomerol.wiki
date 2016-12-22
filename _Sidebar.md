@@ -3,7 +3,6 @@
 * [API Versions](https://github.com/arthuretnicolas/pomerol/wiki/Api-Versions)
 * [Response Format](https://github.com/arthuretnicolas/pomerol/wiki/Response-Format)
 * [Making Authenticated API Calls](https://github.com/arthuretnicolas/pomerol/wiki/Making-Authenticated-API-Calls)
-* [Using Refresh Tokens](https://github.com/arthuretnicolas/pomerol/wiki/Using-Refresh-Tokens)
 * [HTTP Status Codes](https://github.com/arthuretnicolas/pomerol/wiki/HTTP-Status-Codes)
 
 ## API Endpoints
