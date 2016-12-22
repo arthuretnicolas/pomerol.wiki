@@ -116,7 +116,7 @@ No particular data.
 
 ```javascript
 {
-  "email" : "email@email.com"
+  "email": "email@email.com"
 }
 ```
 
@@ -146,7 +146,7 @@ Will try to find a matching user in the database and send him an email with a re
 
 ```javascript
 {
-  "token" : "securetoken",
+  "token": "securetoken",
   "password": "newsuperpassword"
 }
 ```
