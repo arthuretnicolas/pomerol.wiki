@@ -1,0 +1,48 @@
+## Login & logout
+
+### Login
+#### Endpoint
+* **URI** : /api/v1/signin
+* **Method** : POST
+* **Credentials** : None
+* **Values**
+ * email : The user's email
+ * password : The user's password
+
+```javascript
+{
+  "email" : "john@doe.com",
+  "password" : "superpassword"
+}
+```
+
+#### Action
+Will try to login with the given credentials, and start the session for this user. Relative information of the connected user will be send back.
+
+#### Response
+The connected user.
+
+```javascript
+{
+	"user_id": 2342432,
+	"jwt": "supersecuretoken"
+}
+```
+### Logout
+#### Endpoint
+* **URI** : /api/signout 
+* **Method** : GET
+* **Credentials** : None
+* **Values** : None
+
+#### Action
+Will log out the user if this current user is connect. If not connected, no actions will be performed.
+
+#### Response
+No particular data.
+
+```javascript
+{
+    "ok": true
+}
+```
