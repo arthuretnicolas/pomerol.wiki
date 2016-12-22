@@ -88,7 +88,7 @@ The connected user.
 Same as signup with Google
 ### Logout
 #### Endpoint
-* **URI** : /api/signout 
+* **URI** : /api/v1/signout 
 * **Method** : GET
 * **Credentials** : None
 * **Values** : None
