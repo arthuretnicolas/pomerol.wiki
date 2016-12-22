@@ -1,3 +1,33 @@
+## Signup
+
+### Signup with email
+#### Endpoint
+* **URI** : /api/v1/signup
+* **Method** : POST
+* **Credentials** : None
+* **Values**
+ * email : The user's email
+ * password : The user's password
+
+```javascript
+{
+  "email" : "john@doe.com",
+  "password" : "superpassword"
+}
+```
+
+#### Action
+Will try to signup the user with the given parameters, and start the session for this user. Relative information of the connected user will be send back.
+
+#### Response
+The connected user.
+
+```javascript
+{
+	"user_id": 2342432,
+	"jwt": "supersecuretoken"
+}
+```
 ## Login & logout
 
 ### Login
