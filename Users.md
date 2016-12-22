@@ -22,7 +22,7 @@ Will try to change the current user's password.
 #### Response
 200 Empty response. --> Improve maybe with current user view.
 
-400 bad request if user email is wrong
+400 bad request if user password is wrong
 
 ```javascript
 {
