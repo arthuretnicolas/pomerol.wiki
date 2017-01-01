@@ -8,16 +8,18 @@
 * **Values**
  * name: Organization's name
  * country_id: Organization's country
+ * base64_logo_data: Organization's logo encoded in base64
 
 ```javascript
 {
   "name": "Great company",
-  "country_id": 1
+  "country_id": 1,
+  "base64_logo_data": "data:image/gif;base64,R0lGODlhAQABAIAAAAUEBAAAACwAAAAAAQABAAACAkQBADs="
 }
 ```
 
 #### Action
-Will try to create an organization.
+Will try to create an organization. Will try to upload logo to s3.
 
 #### Response
 201 The created organization.
@@ -39,6 +41,8 @@ Will try to create an organization.
   "country": {
     "name": "Australia",
     "id": 1
-  }
+  },
+  "logo_thumb_url": "https://s3.amazonaws.com/pomerol/organizations/51/thumb.png?v=63650491977",
+  "logo_large_url": "https://s3.amazonaws.com/pomerol/organizations/51/large.png?v=63650491977"
 }
 ```
