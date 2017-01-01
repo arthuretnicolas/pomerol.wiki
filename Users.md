@@ -29,3 +29,27 @@ Will try to change the current user's password.
   "error": "bad password"
 }
 ```
+
+### Update current user
+#### Endpoint
+* **URI** : /api/v1/users/:userId
+* **Method** : PUT
+* **Credentials** : user
+* **Values**
+ * first_name: updated first name
+ * last_name: updated last name
+ * base64_photo_data: encoded profile picture
+
+```javascript
+{
+  "first_name": "new first name",
+  "last_name": "new last name",
+  "base64_photo_data": "data:image/gif;base64,R0lGODlhAQABAIAAAAUEBAAAACwAAAAAAQABAAACAkQBADs="
+}
+```
+
+#### Action
+Will try to update the current user's informations.
+
+#### Response
+200 with the current user object
