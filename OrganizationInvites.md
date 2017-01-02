@@ -1,3 +1,67 @@
+### Create an invite
+#### Endpoint
+* **URI** : /api/v1/organizations/:id/invites
+* **Method** : POST
+* **Credentials** : user must be manager or higher of the organization
+* **Values**
+ * email: the email of the guy you want to invite
+ * role: the role you want to give to this guy (viewer author manager admin) 
+ * message (optional): the message displayed in the email sent to the invitee to join the organization
+* **Roles**
+ 	* viewer can only access reports
+ 	* author has access to reports plus the ability to create/edit quotes, templates, contacts but can't send quotes
+ 	* manager has full access except for billing, user management, and data exports
+ 	* admin and owner are users with full access
+
+```
+{
+	"email": "arthur@lemagnifique.com",
+	"role": "manager"
+}
+```
+	
+#### Action
+Will try to create the invite. Email can be invited once per organization. Transactional email is sent in the locale of the creator of the invite.
+
+#### Response
+201 with the invite object
+
+```
+{
+  "updated_at": "2017-01-02T13:21:00Z",
+  "sender": {
+    "name": "Nicolas Goumard",
+    "id": 1,
+    "email": "nicolas.goumard@gmail.com"
+  },
+  "role": "manager",
+  "pending": true,
+  "inserted_at": "2017-01-02T13:21:00Z",
+  "id": 42,
+  "email": "arthur@lemagnifique.com"
+}
+```
+
+422 - Unprocessable entity
+
+```
+{
+  "errors": {
+    "role": [
+      "is invalid"
+    ]
+  }
+}
+
+{
+  "errors": {
+    "organization_id_email": [
+      "has already been taken"
+    ]
+  }
+}
+```
+
 ### Show invite (public)
 #### Endpoint
 * **URI** : /api/v1/invites/:token
