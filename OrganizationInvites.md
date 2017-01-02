@@ -2,7 +2,7 @@
 #### Endpoint
 * **URI** : /api/v1/organizations/:id/invites
 * **Method** : POST
-* **Credentials** : user must be manager or owner of the organization
+* **Credentials** : user must be at least manager of the organization
 * **Values**
  * email: the email of the guy you want to invite
  * role: the role you want to give to this guy (viewer author manager admin) 
