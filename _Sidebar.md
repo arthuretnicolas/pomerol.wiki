@@ -8,5 +8,6 @@
 ## API Endpoints
 * [Authentication](https://github.com/arthuretnicolas/pomerol/wiki/Authentication)
 * [Organizations](https://github.com/arthuretnicolas/pomerol/wiki/Organizations)
+* [OrganizationInvites](https://github.com/arthuretnicolas/pomerol/wiki/OrganizationInvites)
 * [Users](https://github.com/arthuretnicolas/pomerol/wiki/Users)
 * [Users Membership](https://github.com/arthuretnicolas/pomerol/wiki/User-Membership)
