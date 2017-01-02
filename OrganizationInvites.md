@@ -1,4 +1,4 @@
-### Create an invite
+### Create an invitation
 #### Endpoint
 * **URI** : /api/v1/organizations/:id/invites
 * **Method** : POST
@@ -21,10 +21,10 @@
 ```
 	
 #### Action
-Will try to create the invite. Email can be invited once per organization. Transactional email is sent in the locale of the creator of the invite.
+Will try to create the invitation. Email can be invited once per organization. Transactional email is sent in the locale of the invitation creator.
 
 #### Response
-201 with the invite object
+201 with the invitation object
 
 ```
 {
@@ -71,14 +71,14 @@ Will try to create the invite. Email can be invited once per organization. Trans
  * token: the invite token sent to the invitee
 
 #### Action
-Will try to get the invite by token. Used to display a dedicated page to join the organization following the invite.
+Will try to get the invitation by token. Used to display a dedicated page to join the organization following the invitation.
 
 #### Response
 200 with the current user object
 
 * pending -> never used to create an account
-* expired -> younger than seven days
-* sender -> the guy who created the invite
+* expired -> less than seven days
+* sender -> the guy who created the invitation
 * organization_name -> the organization name the user can join with this token
 
 ```
