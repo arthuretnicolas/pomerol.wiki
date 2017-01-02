@@ -37,6 +37,21 @@ Will try to create an organization. Will try to upload logo to s3.
       "email": "my@email.com"
     }
   ],
+  "invites": [
+    {
+      "updated_at": "2017-01-02T13:21:00Z",
+      "sender": {
+        "name": "Nicolas Goumard",
+        "id": 1,
+        "email": "nicolas.goumard@gmail.com"
+      },
+      "role": "manager",
+      "pending": true,
+      "inserted_at": "2017-01-02T13:21:00Z",
+      "id": 42,
+      "email": "arthur@lemagnifique.com"
+    }
+  ],
   "id": 43,
   "country": {
     "name": "Australia",
