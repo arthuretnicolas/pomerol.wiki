@@ -7,7 +7,7 @@
 * **Credentials** : user with a country set
 * **Values**
  * name: Organization's name
- * country_id: Organization's country
+ * country_code: Organization's country (FRA, IRL ...)
  * base64_logo_data: Organization's logo encoded in base64
  * address1 (optional) : postal address
  * address2 (optional)
@@ -25,7 +25,7 @@
   "zip": "75005",
   "city": "Paris",
   "state": "IDF",
-  "country_id": "binary-id",
+  "country_code": "FRA",
   "phone": "+33612345678"
 }
 ```
@@ -64,16 +64,13 @@ Will try to create an organization. Will try to upload logo to s3.
       "email": "arthur@lemagnifique.com"
     }
   ],
-  "id": "binary-id",
+  "id": "311413f4-c421-4312-8b2d-4f7a6b608fe1",
   "address1": "Address1",
   "address2": "Address2",
   "city": "Paris",
   "state": "IDF",
   "zip": "75000",
-  "country": {
-    "name": "Australia",
-    "id": "binary-id-dzd"
-  },
+  "country": "FRA",
   "phone": "+33612345678",
   "onboarding": false,
   "currency_code": "EUR",
