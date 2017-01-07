@@ -11,3 +11,5 @@
 * [OrganizationInvites](https://github.com/arthuretnicolas/pomerol/wiki/OrganizationInvites)
 * [Users](https://github.com/arthuretnicolas/pomerol/wiki/Users)
 * [Users Membership](https://github.com/arthuretnicolas/pomerol/wiki/User-Membership)
+* [Quotes](https://github.com/arthuretnicolas/pomerol/wiki/Quotes)
+* [Contacts](https://github.com/arthuretnicolas/pomerol/wiki/Contacts)
