@@ -14,6 +14,7 @@
  * zip (optional)
  * city (optional)
  * state (optional)
+ * phone (optional) : Organization's phone number
 
 ```javascript
 {
@@ -24,7 +25,8 @@
   "zip": "75005",
   "city": "Paris",
   "state": "IDF",
-  "country_id": "binary-id"
+  "country_id": "binary-id",
+  "phone": "+33612345678"
 }
 ```
 
@@ -72,6 +74,7 @@ Will try to create an organization. Will try to upload logo to s3.
     "name": "Australia",
     "id": "binary-id-dzd"
   },
+  "phone": "+33612345678",
   "logo_thumb_url": "https://s3.amazonaws.com/pomerol/organizations/51/thumb.png?v=63650491977",
   "logo_large_url": "https://s3.amazonaws.com/pomerol/organizations/51/large.png?v=63650491977"
 }
