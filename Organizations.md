@@ -8,7 +8,7 @@
 * **Values**
  * name: Organization's name
  * country_code: Organization's country (FRA, IRL ...)
- * base64_logo_data: Organization's logo encoded in base64
+ * base64_logo_data (optional): Organization's logo encoded in base64
  * address1 (optional) : postal address
  * address2 (optional)
  * zip (optional)
