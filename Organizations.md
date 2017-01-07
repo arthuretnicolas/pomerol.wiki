@@ -4,7 +4,7 @@
 #### Endpoint
 * **URI** : /api/v1/organizations
 * **Method** : POST
-* **Credentials** : user
+* **Credentials** : user with a country set
 * **Values**
  * name: Organization's name
  * country_id: Organization's country
@@ -75,6 +75,8 @@ Will try to create an organization. Will try to upload logo to s3.
     "id": "binary-id-dzd"
   },
   "phone": "+33612345678",
+  "onboarding": false,
+  "currency_code": "EUR",
   "logo_thumb_url": "https://s3.amazonaws.com/pomerol/organizations/51/thumb.png?v=63650491977",
   "logo_large_url": "https://s3.amazonaws.com/pomerol/organizations/51/large.png?v=63650491977"
 }
