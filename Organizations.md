@@ -13,7 +13,7 @@
  * address2 (optional)
  * zip (optional)
  * city (optional)
- * state
+ * state (optional)
 
 ```javascript
 {
