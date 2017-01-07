@@ -9,12 +9,22 @@
  * name: Organization's name
  * country_id: Organization's country
  * base64_logo_data: Organization's logo encoded in base64
+ * address1 (optional) : postal address
+ * address2 (optional)
+ * zip (optional)
+ * city (optional)
+ * state
 
 ```javascript
 {
   "name": "Great company",
-  "country_id": 1,
-  "base64_logo_data": "data:image/gif;base64,R0lGODlhAQABAIAAAAUEBAAAACwAAAAAAQABAAACAkQBADs="
+  "base64_logo_data": "data:image/gif;base64,R0lGODlhAQABAIAAAAUEBAAAACwAAAAAAQABAAACAkQBADs=",
+  "address1": "Rue de la côte",
+  "address2": "Batiment 3",
+  "zip": "75005",
+  "city": "Paris",
+  "state": "IDF",
+  "country_id": "binary-id"
 }
 ```
 
@@ -52,10 +62,15 @@ Will try to create an organization. Will try to upload logo to s3.
       "email": "arthur@lemagnifique.com"
     }
   ],
-  "id": 43,
+  "id": "binary-id",
+  "address1": "Address1",
+  "address2": "Address2",
+  "city": "Paris",
+  "state": "IDF",
+  "zip": "75000",
   "country": {
     "name": "Australia",
-    "id": 1
+    "id": "binary-id-dzd"
   },
   "logo_thumb_url": "https://s3.amazonaws.com/pomerol/organizations/51/thumb.png?v=63650491977",
   "logo_large_url": "https://s3.amazonaws.com/pomerol/organizations/51/large.png?v=63650491977"
