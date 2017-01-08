@@ -14,6 +14,7 @@
  * zip (optional)
  * city (optional)
  * state (optional)
+ * website (optional)
  * phone (optional) : Organization's phone number
 
 ```javascript
@@ -26,7 +27,8 @@
   "city": "Paris",
   "state": "IDF",
   "country_code": "FRA",
-  "phone": "+33612345678"
+  "phone": "+33612345678",
+  "website": "http://www.google.com"
 }
 ```
 
@@ -75,6 +77,7 @@ To be updated : Will try to upload logo to s3. No logo is given to the api on cr
   "phone": "+33612345678",
   "onboarding": false,
   "currency_code": "EUR",
+  "website": "http://www.google.com",
   "logo_thumb_url": "https://s3.amazonaws.com/pomerol/organizations/51/thumb.png?v=63650491977",
   "logo_large_url": "https://s3.amazonaws.com/pomerol/organizations/51/large.png?v=63650491977"
 }
