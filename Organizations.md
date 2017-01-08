@@ -33,7 +33,7 @@
 ```
 
 #### Action
-Will try to create an organization. Will set onboarding to false. Will set currency_code to the default_currency_code of the selected country.
+Will try to create an organization. Will set onboarding to false. Will set currency_code, currency_locale, date_format to the defaults of the selected country.
 To be updated : Will try to upload logo to s3. No logo is given to the api on creation. Move this to organization update.
 
 #### Response
@@ -77,6 +77,8 @@ To be updated : Will try to upload logo to s3. No logo is given to the api on cr
   "phone": "+33612345678",
   "onboarding": false,
   "currency_code": "EUR",
+  "currency_locale": "en_US",
+  "date_format": "US",
   "website": "http://www.google.com",
   "logo_thumb_url": "https://s3.amazonaws.com/pomerol/organizations/51/thumb.png?v=63650491977",
   "logo_large_url": "https://s3.amazonaws.com/pomerol/organizations/51/large.png?v=63650491977"
