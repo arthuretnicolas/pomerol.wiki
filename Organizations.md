@@ -4,7 +4,7 @@
 #### Endpoint
 * **URI** : /api/v1/organizations
 * **Method** : POST
-* **Credentials** : user with a country set
+* **Credentials** : user
 * **Values**
  * name: Organization's name
  * country_code: Organization's country (FRA, IRL ...)
