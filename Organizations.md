@@ -31,7 +31,8 @@
 ```
 
 #### Action
-Will try to create an organization. Will try to upload logo to s3.
+Will try to create an organization. Will set onboarding to false. Will set currency_code to the default_currency_code of the selected country.
+To be updated : Will try to upload logo to s3. No logo is given to the api on creation. Move this to organization update.
 
 #### Response
 201 The created organization.
