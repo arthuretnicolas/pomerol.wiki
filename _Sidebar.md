@@ -9,6 +9,7 @@
 * [Authentication](https://github.com/arthuretnicolas/pomerol/wiki/Authentication)
 * [Organizations](https://github.com/arthuretnicolas/pomerol/wiki/Organizations)
 * [OrganizationTaxRates](https://github.com/arthuretnicolas/pomerol/wiki/OrganizationTaxRates)
+* [SalesCategories](https://github.com/arthuretnicolas/pomerol/wiki/SalesCategories)
 * [OrganizationTransactionalEmails](https://github.com/arthuretnicolas/pomerol/wiki/OrganizationTransactionalEmails)
 * [OrganizationInvites](https://github.com/arthuretnicolas/pomerol/wiki/OrganizationInvites)
 * [Users](https://github.com/arthuretnicolas/pomerol/wiki/Users)
