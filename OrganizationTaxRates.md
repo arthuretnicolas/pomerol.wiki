@@ -70,7 +70,7 @@ Will try to create an organization tax rate. Will set default values for archive
  * name: Tax name. Only one per organization -> cannot have two taxes with the same name.
  * tax_rate_percent: Tax rate (between 0&100%)
  * archived: Soft delete boolean. Cannot archive a default tax rate. User must have a default tax rate before archiving.
- * default: Organization's default tax rate. When set to true, update all other tax rates of the organization to set default = false.
+ * default: Organization's default tax rate. When set to true, update old default tax rate of the organization to set default = false.
 
 ```javascript
 {
