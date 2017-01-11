@@ -80,12 +80,3 @@ Will try to delete a notification email.
 
 #### Response
 204 empty response.
-
-```javascript
-{
-  "type": "new-quote",
-  "organization_id": "8e8e1957-fa09-49c7-9d7e-b34689ec79b6",
-  "id": "7cc467eb-d499-4ec0-84ce-0389db2b452d",
-  "email": "arthur@letresbeau.com"
-}
-```
