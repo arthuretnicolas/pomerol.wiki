@@ -16,3 +16,4 @@
 * [Users Membership](https://github.com/arthuretnicolas/pomerol/wiki/User-Membership)
 * [Quotes](https://github.com/arthuretnicolas/pomerol/wiki/Quotes)
 * [Contacts](https://github.com/arthuretnicolas/pomerol/wiki/Contacts)
+* [NotificationEmails](https://github.com/arthuretnicolas/pomerol/wiki/NotificationEmails)
