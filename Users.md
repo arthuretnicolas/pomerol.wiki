@@ -39,17 +39,19 @@ Will try to change the current user's password.
  * first_name: updated first name
  * last_name: updated last name
  * base64_photo_data: encoded profile picture
+ * email: updated email
 
 ```javascript
 {
   "first_name": "new first name",
   "last_name": "new last name",
-  "base64_photo_data": "data:image/gif;base64,R0lGODlhAQABAIAAAAUEBAAAACwAAAAAAQABAAACAkQBADs="
+  "base64_photo_data": "data:image/gif;base64,R0lGODlhAQABAIAAAAUEBAAAACwAAAAAAQABAAACAkQBADs=",
+  "email": "newemail@email.com"
 }
 ```
 
 #### Action
-Will try to update the current user's informations.
+Will try to update the current user's informations. There is a unique constraint on email.
 
 #### Response
 200 with the current user object
