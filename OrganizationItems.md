@@ -23,10 +23,10 @@ Used to manage a collection of items sold by an organization. It's used to store
 	"description": "DESCRIPTION OF THE ITEM",
 	"attachments": [
 		{
-			"base64_attachment_data": "base64data1..."
+			"base64_media_data": "base64data1..."
 		},
 		{
-			"base64_attachment_data": "base64data2..."
+			"base64_media_data": "base64data2..."
 		}
 	]
 }
@@ -36,19 +36,41 @@ Used to manage a collection of items sold by an organization. It's used to store
 Will try to create an organization text item and upload the attachments to S3. 
 
 #### Response
-201 The created object.
+201 The created organization_item.
+
+* Response without attachments
 
 ```javascript
 {
-  "id": "8f53c8ef-df3f-4ea5-96b9-ab40db31ab3e",
   "type": "text-item",
-  "organization_id": "8e8e1957-fa09-49c7-9d7e-b34689ec79b6",
-  "title": "SUPER TITLE OF THE ITEM",
-  "description": "DESCRIPTION OF THE ITEM",
-  "attachments": [
-  	...
-  ]
+  "title": "dzedz",
+  "organization_id": "d6e08449-b449-46da-aec3-f27eb7f389af",
+  "id": "7fa94528-100e-4e88-90b7-7afe78009055",
+  "description": "desc",
+  "attachments": [],
+  "archived": false
 }
+```
+
+* Response with attachments
+
+```
+{
+  "type": "text-item",
+  "title": "dzedz",
+  "organization_id": "d6e08449-b449-46da-aec3-f27eb7f389af",
+  "id": "b0e698b5-b01a-4329-9b86-d36208698908",
+  "description": "desc",
+  "attachments": [
+    {
+      "media_thumb_url": "https://s3.amazonaws.com/pomerol/attachments/aca44588-c4b0-44e4-9eac-e5a44f97681d/thumb.png?v=63651727530",
+      "media_large_url": "https://s3.amazonaws.com/pomerol/attachments/aca44588-c4b0-44e4-9eac-e5a44f97681d/large.png?v=63651727530",
+      "id": "aca44588-c4b0-44e4-9eac-e5a44f97681d"
+    }
+  ],
+  "archived": false
+}
+
 ```
 
 ### Create a price-item
