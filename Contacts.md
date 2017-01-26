@@ -14,6 +14,8 @@ We manage two types of contacts (person & company)
  * last_name (optional): Contact's lastname
  * addresses (optional). Array of ContactAddress (address1, address2, city, zip, state, country_code, type {primary postal physical})
  * fields (optional): contact's fields. Array of ContactField (type and value). Type is in primary_phone work_phone mobile_phone home_phone website twitter skype fax.
+ * company_name (optional) : create a company for this contact
+ * company\_id (optional) : assoc an existing company to this contact. Cannot give company_name & company_id together.
 
 ```javascript
 {
@@ -21,6 +23,7 @@ We manage two types of contacts (person & company)
 	"first_name": "FN",
 	"last_name": "LN",
 	"email": "email@email.com",
+	"company_name": "Pomerol",
 	"fields": [
 		{
 			"type": "fax",
@@ -75,6 +78,10 @@ Will try to create a contact for the organization.
   ],
   "email": "email@email.com",
   "contact_type": "person",
+  "company": {
+    "name": "Pomerol",
+    "id": "e0ea82af-d3f4-48ea-b65a-ca141736be93"
+  },
   "company": null,
   "archived": false,
   "addresses": [
