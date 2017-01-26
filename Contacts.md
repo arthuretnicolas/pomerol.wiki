@@ -82,6 +82,10 @@ Will try to create a contact for the organization.
     "name": "Pomerol",
     "id": "e0ea82af-d3f4-48ea-b65a-ca141736be93"
   },
+  "company": {
+    "name": "Pomerol",
+    "id": "e0ea82af-d3f4-48ea-b65a-ca141736be93"
+  },
   "company": null,
   "archived": false,
   "addresses": [
