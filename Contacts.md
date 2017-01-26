@@ -23,7 +23,7 @@ We manage two types of contacts (person & company)
 	"first_name": "FN",
 	"last_name": "LN",
 	"email": "email@email.com",
-	"company_name": "Pomerol",
+	"company_name": "Pomerol", # optional. You can also pass down an existing company with "company_id": "23af2844-dfb2-4ec5-988d-1c7289f8a3e1". This ContactCompany must belongs to the organization you are working on.
 	"fields": [
 		{
 			"type": "fax",
