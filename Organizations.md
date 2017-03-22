@@ -56,9 +56,9 @@ To be updated : Will try to upload logo to s3. No logo is given to the api on cr
     {
       "updated_at": "2017-01-02T13:21:00Z",
       "sender": {
-        "name": "Nicolas Goumard",
+        "name": "Nicolas G",
         "id": 1,
-        "email": "nicolas.goumard@gmail.com"
+        "email": "nicolas@gmail.com"
       },
       "role": "manager",
       "pending": true,
